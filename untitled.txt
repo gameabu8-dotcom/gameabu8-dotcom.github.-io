@@ -1,1 +1,109 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="register-box">
+<h2>Create Account</h2>
+
+<form>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<div class="otp-box">
+<input type="text" placeholder="OTP Code" required>
+<button type="button">Send OTP</button>
+</div>
+
+<input type="text" placeholder="Invite Code">
+
+<input type="password" placeholder="Password" required>
+
+<input type="password" placeholder="Confirm Password" required>
+
+<button class="register-btn" type="submit">Register</button>
+
+<p>Already have an account?
+<a href="#">Login</a>
+</p>
+
+</form>
+</div>
+
+</body>
+</html>body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#0f172a;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.register-box{
+background:#fff;
+width:350px;
+padding:25px;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,0,0,.3);
+}
+
+.register-box h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+input{
+width:100%;
+padding:12px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:8px;
+box-sizing:border-box;
+}
+
+.otp-box{
+display:flex;
+gap:10px;
+}
+
+.otp-box button{
+padding:12px;
+background:#2563eb;
+color:#fff;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.register-btn{
+width:100%;
+padding:12px;
+margin-top:10px;
+background:#16a34a;
+color:white;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+.register-btn:hover{
+background:#15803d;
+}
+
+p{
+text-align:center;
+}
+
+a{
+text-decoration:none;
+color:#2563eb;
+}
